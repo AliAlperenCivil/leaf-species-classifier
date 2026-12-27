@@ -1,0 +1,35 @@
+| genus | species | total_leaves | train_leaves | test_leaves | test_leaf_ratio | train_images | test_images | min_cv_fold_leaves | max_cv_fold_leaves | train_trees | test_trees | cross_tree_eligible | ct_fold0_trees | ct_fold1_trees |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Acer | Acer campestre | 27 | 21 | 6 | 0.2222 | 84 | 24 | 4 | 5 | 3 | 3 | Yes | 1 | 2 |
+| Acer | Acer ginnala | 30 | 24 | 6 | 0.2000 | 96 | 24 | 4 | 5 | 1 | 1 | No | 0 | 0 |
+| Acer | Acer griseum | 20 | 16 | 4 | 0.2000 | 64 | 16 | 3 | 4 | 2 | 2 | Yes | 1 | 1 |
+| Acer | Acer negundo | 49 | 39 | 10 | 0.2041 | 156 | 40 | 7 | 8 | 5 | 5 | Yes | 3 | 2 |
+| Acer | Acer palmatum | 30 | 24 | 6 | 0.2000 | 96 | 24 | 4 | 5 | 3 | 3 | Yes | 2 | 1 |
+| Acer | Acer pensylvanicum | 30 | 24 | 6 | 0.2000 | 96 | 24 | 4 | 5 | 3 | 3 | Yes | 1 | 2 |
+| Acer | Acer platanoides | 30 | 24 | 6 | 0.2000 | 96 | 24 | 4 | 5 | 3 | 2 | Yes | 1 | 2 |
+| Acer | Acer pseudoplatanus | 30 | 24 | 6 | 0.2000 | 96 | 24 | 4 | 5 | 3 | 3 | Yes | 2 | 1 |
+| Acer | Acer rubrum | 63 | 50 | 13 | 0.2063 | 200 | 52 | 10 | 10 | 6 | 6 | Yes | 3 | 3 |
+| Acer | Acer saccharinum | 37 | 30 | 7 | 0.1892 | 120 | 28 | 6 | 6 | 5 | 4 | Yes | 3 | 2 |
+| Acer | Acer saccharum | 39 | 31 | 8 | 0.2051 | 127 | 32 | 6 | 7 | 4 | 5 | Yes | 2 | 2 |
+| Betula | Betula alleghaniensis | 30 | 24 | 6 | 0.2000 | 96 | 24 | 4 | 5 | 3 | 3 | Yes | 1 | 2 |
+| Betula | Betula jacqemontii | 30 | 24 | 6 | 0.2000 | 96 | 24 | 4 | 5 | 3 | 2 | Yes | 2 | 1 |
+| Betula | Betula lenta | 30 | 24 | 6 | 0.2000 | 96 | 24 | 4 | 5 | 3 | 3 | Yes | 2 | 1 |
+| Betula | Betula nigra | 30 | 24 | 6 | 0.2000 | 96 | 24 | 4 | 5 | 3 | 3 | Yes | 1 | 2 |
+| Betula | Betula populifolia | 30 | 24 | 6 | 0.2000 | 96 | 24 | 4 | 5 | 3 | 2 | Yes | 2 | 1 |
+| Prunus | Prunus pensylvanica | 30 | 24 | 6 | 0.2000 | 96 | 24 | 4 | 5 | 3 | 2 | Yes | 1 | 2 |
+| Prunus | Prunus sargentii | 30 | 24 | 6 | 0.2000 | 96 | 24 | 4 | 5 | 2 | 2 | Yes | 1 | 1 |
+| Prunus | Prunus serotina | 30 | 25 | 5 | 0.1667 | 104 | 24 | 5 | 5 | 6 | 4 | Yes | 3 | 3 |
+| Prunus | Prunus serrulata | 30 | 24 | 6 | 0.2000 | 96 | 24 | 4 | 5 | 3 | 3 | Yes | 2 | 1 |
+| Prunus | Prunus subhirtella | 30 | 24 | 6 | 0.2000 | 96 | 24 | 4 | 5 | 3 | 2 | Yes | 1 | 2 |
+| Prunus | Prunus virginiana | 30 | 24 | 6 | 0.2000 | 96 | 24 | 4 | 5 | 3 | 2 | Yes | 1 | 2 |
+| Prunus | Prunus yedoensis | 30 | 24 | 6 | 0.2000 | 96 | 24 | 4 | 5 | 3 | 3 | Yes | 1 | 2 |
+| Tilia | Tilia americana | 36 | 28 | 8 | 0.2222 | 112 | 32 | 5 | 6 | 5 | 5 | Yes | 2 | 3 |
+| Tilia | Tilia cordata | 30 | 24 | 6 | 0.2000 | 96 | 24 | 4 | 5 | 3 | 3 | Yes | 2 | 1 |
+| Tilia | Tilia europaea | 30 | 24 | 6 | 0.2000 | 96 | 24 | 4 | 5 | 3 | 3 | Yes | 1 | 2 |
+| Tilia | Tilia tomentosa | 30 | 24 | 6 | 0.2000 | 96 | 24 | 4 | 5 | 3 | 2 | Yes | 2 | 1 |
+| Ulmus | Ulmus americana | 50 | 40 | 10 | 0.2000 | 160 | 40 | 8 | 8 | 5 | 5 | Yes | 2 | 3 |
+| Ulmus | Ulmus glabra | 26 | 21 | 5 | 0.1923 | 84 | 20 | 4 | 5 | 2 | 1 | Yes | 1 | 1 |
+| Ulmus | Ulmus parvifolia | 30 | 24 | 6 | 0.2000 | 96 | 24 | 4 | 5 | 3 | 3 | Yes | 2 | 1 |
+| Ulmus | Ulmus procera | 30 | 24 | 6 | 0.2000 | 96 | 24 | 4 | 5 | 3 | 2 | Yes | 2 | 1 |
+| Ulmus | Ulmus pumila | 30 | 24 | 6 | 0.2000 | 96 | 24 | 4 | 5 | 3 | 3 | Yes | 2 | 1 |
+| Ulmus | Ulmus rubra | 67 | 54 | 13 | 0.1940 | 216 | 52 | 10 | 11 | 8 | 7 | Yes | 4 | 4 |
