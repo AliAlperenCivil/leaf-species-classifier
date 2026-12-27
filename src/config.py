@@ -34,3 +34,6 @@ SPLIT_MANIFEST_PATH: Path = PROCESSED_DATA_DIR / "split_manifest.csv"
 MODELS_DIR: Path = REPO_ROOT / "models"
 REPORTS_FIGURES_DIR: Path = REPO_ROOT / "reports" / "figures"
 REPORTS_TABLES_DIR: Path = REPO_ROOT / "reports" / "tables"
+
+LEAFSNAP_INDEX_FILENAME: str = "leafsnap-dataset-images.txt"
+REPORT_FIGURE_DPI: int = 300
