@@ -202,11 +202,13 @@ def test_locked_test_quarantine_blocks_test_rows_and_forbids_override_in_phase3(
             n_features=26,
         )
 
-    # Static anti-leakage audit: Phase-3 model/evaluation code must never enable allow_locked_test.
+    # Static anti-leakage audit: library modules and Phase-3 scripts must never access locked test.
     for py_file in (
         REPO_ROOT / "src" / "models" / "estimators.py",
         REPO_ROOT / "src" / "models" / "hierarchical.py",
+        REPO_ROOT / "src" / "models" / "artifact_io.py",
         REPO_ROOT / "src" / "evaluation" / "metrics.py",
+        REPO_ROOT / "src" / "evaluation" / "error_analysis.py",
         REPO_ROOT / "scripts" / "train_and_eval_cv.py",
     ):
         text = py_file.read_text(encoding="utf-8")
