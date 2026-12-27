@@ -31,6 +31,7 @@ DEFAULT_LEAFSNAP_ROOT: Path = Path(
 
 PROCESSED_DATA_DIR: Path = REPO_ROOT / "data" / "processed"
 SPLIT_MANIFEST_PATH: Path = PROCESSED_DATA_DIR / "split_manifest.csv"
+FEATURES_CACHE_PATH: Path = PROCESSED_DATA_DIR / "leaf_features.npz"
 MODELS_DIR: Path = REPO_ROOT / "models"
 REPORTS_FIGURES_DIR: Path = REPO_ROOT / "reports" / "figures"
 REPORTS_TABLES_DIR: Path = REPO_ROOT / "reports" / "tables"
