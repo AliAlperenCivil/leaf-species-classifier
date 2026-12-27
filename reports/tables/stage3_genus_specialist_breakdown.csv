@@ -1,0 +1,11 @@
+model_family,feature_preset,genus,n_species,n_samples,stage1_precision,stage1_recall,stage1_f1,oracle_species_macro_f1,oracle_species_top1,hier_hard_macro_f1,hier_soft_macro_f1,flat_macro_f1,delta_soft_minus_flat_f1,oracle_minus_soft_gap,hard_type1_genus_err,hard_type2_sibling_err,soft_type1_genus_err,soft_type2_sibling_err,top_soft_confusion
+soft_vote_classical,all_features,Acer,11,1231,0.9910,0.9878,0.9894,0.9888,0.9878,0.9830,0.9839,0.9793,0.0046,0.0049,15,13,14,12,Acer pensylvanicum -> Betula populifolia (4)
+soft_vote_classical,all_features,Betula,5,480,0.9402,0.9500,0.9451,0.9812,0.9812,0.9260,0.9324,0.9560,-0.0236,0.0488,24,9,20,9,Betula populifolia -> Acer rubrum (9)
+soft_vote_classical,all_features,Prunus,7,680,0.9865,0.9691,0.9777,0.9500,0.9500,0.9281,0.9344,0.9265,0.0080,0.0156,21,33,17,33,Prunus serotina -> Prunus pensylvanica (9)
+soft_vote_classical,all_features,Tilia,4,400,0.9949,0.9825,0.9887,0.9674,0.9675,0.9560,0.9572,0.9555,0.0017,0.0102,7,13,6,13,Tilia americana -> Tilia europaea (4)
+soft_vote_classical,all_features,Ulmus,6,748,0.9647,0.9853,0.9749,0.9480,0.9452,0.9210,0.9241,0.9083,0.0159,0.0238,11,41,11,40,Ulmus americana -> Ulmus rubra (10)
+soft_vote_classical,shape_margin_texture,Acer,11,1231,0.9910,0.9870,0.9890,0.9753,0.9756,0.9678,0.9684,0.9658,0.0026,0.0069,16,29,17,28,Acer rubrum -> Acer ginnala (6)
+soft_vote_classical,shape_margin_texture,Betula,5,480,0.9302,0.9167,0.9234,0.9688,0.9688,0.8928,0.9052,0.9334,-0.0283,0.0636,40,14,34,13,Betula populifolia -> Acer rubrum (10)
+soft_vote_classical,shape_margin_texture,Prunus,7,680,0.9722,0.9779,0.9751,0.9266,0.9265,0.9013,0.9072,0.8876,0.0196,0.0194,15,50,13,49,Prunus serotina -> Prunus subhirtella (10)
+soft_vote_classical,shape_margin_texture,Tilia,4,400,0.9899,0.9825,0.9862,0.9050,0.9050,0.8903,0.8952,0.8960,-0.0008,0.0098,7,38,4,38,Tilia europaea -> Tilia cordata (13)
+soft_vote_classical,shape_margin_texture,Ulmus,6,748,0.9605,0.9746,0.9675,0.9038,0.9011,0.8744,0.8798,0.8605,0.0193,0.0240,19,71,17,70,Ulmus americana -> Ulmus rubra (12)
