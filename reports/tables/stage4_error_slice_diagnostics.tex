@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\centering
+\caption{Stage-4 Locked Test Error Slices by Tree Visibility, Lighting Mode, and Train-Derived Confidence Threshold}
+\label{tab:stage4_error_slice_diagnostics}
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+\textbf{slice\_group} & \textbf{slice\_name} & \textbf{n\_images} & \textbf{image\_share} & \textbf{n\_leaves} & \textbf{n\_errors} & \textbf{top1\_acc} & \textbf{top3\_acc} & \textbf{mean\_confidence} & \textbf{type1\_genus\_err} & \textbf{type2\_sibling\_err} \\
+\midrule
+tree\_visibility & seen\_tree\_new\_leaf & 884 & 0.9955 & 220 & 42 & 0.9525 & 0.9898 & 0.8932 & 15 & 27 \\
+tree\_visibility & unseen\_tree\_id & 4 & 0.0045 & 1 & 0 & 1.0000 & 1.0000 & 0.9519 & 0 & 0 \\
+lighting\_hint & backlit & 444 & 0.5000 & 221 & 13 & 0.9707 & 0.9910 & 0.9047 & 3 & 10 \\
+lighting\_hint & frontlit & 444 & 0.5000 & 221 & 29 & 0.9347 & 0.9887 & 0.8823 & 12 & 17 \\
+confidence\_band & high\_conf (>= 0.620) & 820 & 0.9234 & 218 & 14 & 0.9829 & 0.9951 & 0.9266 & 2 & 12 \\
+confidence\_band & low\_conf\_warning (< 0.620) & 68 & 0.0766 & 38 & 28 & 0.5882 & 0.9265 & 0.4936 & 13 & 15 \\
+\bottomrule
+\end{tabular}
+\end{table}
