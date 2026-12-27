@@ -1,0 +1,16 @@
+\begin{table}[htbp]
+\centering
+\caption{Stage-2 Mask-Isolated Classical Feature Catalog (112 Features across 4 Groups)}
+\label{tab:stage2_feature_group_summary}
+\begin{tabular}{lrrrrrrr}
+\toprule
+\textbf{feature\_group} & \textbf{n\_features} & \textbf{mask\_domain} & \textbf{invariance\_design} & \textbf{non\_finite\_all} & \textbf{zero\_var\_train} & \textbf{median\_abs\_train} & \textbf{mean\_img\_ms\_total} \\
+\midrule
+shape & 26 & blade\_mask + full\_leaf\_mask & Scale-, rotation-, reflection- \& translation-invariant dimensionless geometry & 0 & 0 & 0.8070 & 148.6242 \\
+margin & 44 & Canonical blade\_mask (sqrt(A)=128) & Multiscale HoCS curvature, EFD harmonic power, radial FFT \& sinus depth & 0 & 0 & 0.0646 & 148.6242 \\
+texture & 26 & 5x5 eroded interior blade\_mask & Intra-leaf z-norm LBP, sentinel-isolated GLCM, venation ridges \& coherence & 0 & 0 & 0.1717 & 148.6242 \\
+color & 16 & 5x5 eroded interior blade\_mask & L1 RGB chromaticity, ExG/GRVI, relative Lab chroma \& core-margin differential & 0 & 0 & 0.1003 & 148.6242 \\
+TOTAL & 112 & Strictly inside OpenCV leaf masks (0 bg px) & Zero background dependency (max\_abs\_diff == 0.0) & 0 & 0 & 0.1749 & 148.6242 \\
+\bottomrule
+\end{tabular}
+\end{table}

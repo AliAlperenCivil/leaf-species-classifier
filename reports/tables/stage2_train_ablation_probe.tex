@@ -1,0 +1,31 @@
+\begin{table}[htbp]
+\centering
+\caption{Stage-2 Train-Only Feature Group Ablation Probe (leaf\_id 5-Fold vs. Cross-Tree 2-Fold CV)}
+\label{tab:stage2_train_ablation_probe}
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+\textbf{cv\_grouping} & \textbf{task} & \textbf{feature\_preset} & \textbf{n\_features} & \textbf{model} & \textbf{macro\_f1\_mean} & \textbf{macro\_f1\_std} & \textbf{top1\_acc\_mean} & \textbf{top1\_acc\_std} & \textbf{top3\_acc\_mean} & \textbf{top3\_acc\_std} \\
+\midrule
+leaf\_id\_5fold & genus\_5class & shape\_only & 26 & logreg\_balanced\_ref & 0.8432 & 0.0239 & 0.8622 & 0.0169 & 0.9952 & 0.0050 \\
+leaf\_id\_5fold & species\_33class & shape\_only & 26 & logreg\_balanced\_ref & 0.7168 & 0.0238 & 0.7149 & 0.0249 & 0.9084 & 0.0229 \\
+tree\_id\_2fold\_crosstree & genus\_5class & shape\_only & 26 & logreg\_balanced\_ref & 0.8189 & 0.0179 & 0.8375 & 0.0165 & 0.9912 & 0.0065 \\
+tree\_id\_2fold\_crosstree & species\_32class\_multitree & shape\_only & 26 & logreg\_balanced\_ref & 0.5889 & 0.0131 & 0.5914 & 0.0239 & 0.8226 & 0.0192 \\
+leaf\_id\_5fold & genus\_5class & shape\_margin & 70 & logreg\_balanced\_ref & 0.9340 & 0.0251 & 0.9433 & 0.0209 & 0.9980 & 0.0021 \\
+leaf\_id\_5fold & species\_33class & shape\_margin & 70 & logreg\_balanced\_ref & 0.8504 & 0.0139 & 0.8497 & 0.0120 & 0.9709 & 0.0097 \\
+tree\_id\_2fold\_crosstree & genus\_5class & shape\_margin & 70 & logreg\_balanced\_ref & 0.8784 & 0.0182 & 0.8953 & 0.0133 & 0.9974 & 0.0003 \\
+tree\_id\_2fold\_crosstree & species\_32class\_multitree & shape\_margin & 70 & logreg\_balanced\_ref & 0.6986 & 0.0129 & 0.7108 & 0.0212 & 0.8976 & 0.0127 \\
+leaf\_id\_5fold & genus\_5class & shape\_margin\_texture & 96 & logreg\_balanced\_ref & 0.9463 & 0.0186 & 0.9534 & 0.0154 & 0.9980 & 0.0019 \\
+leaf\_id\_5fold & species\_33class & shape\_margin\_texture & 96 & logreg\_balanced\_ref & 0.9020 & 0.0125 & 0.8997 & 0.0123 & 0.9813 & 0.0084 \\
+tree\_id\_2fold\_crosstree & genus\_5class & shape\_margin\_texture & 96 & logreg\_balanced\_ref & 0.8952 & 0.0132 & 0.9093 & 0.0091 & 0.9960 & 0.0017 \\
+tree\_id\_2fold\_crosstree & species\_32class\_multitree & shape\_margin\_texture & 96 & logreg\_balanced\_ref & 0.7436 & 0.0003 & 0.7586 & 0.0086 & 0.9169 & 0.0003 \\
+leaf\_id\_5fold & genus\_5class & color\_only & 16 & logreg\_balanced\_ref & 0.4602 & 0.0202 & 0.4716 & 0.0178 & 0.8497 & 0.0127 \\
+leaf\_id\_5fold & species\_33class & color\_only & 16 & logreg\_balanced\_ref & 0.4538 & 0.0208 & 0.4646 & 0.0199 & 0.7143 & 0.0191 \\
+tree\_id\_2fold\_crosstree & genus\_5class & color\_only & 16 & logreg\_balanced\_ref & 0.4281 & 0.0034 & 0.4395 & 0.0048 & 0.8395 & 0.0132 \\
+tree\_id\_2fold\_crosstree & species\_32class\_multitree & color\_only & 16 & logreg\_balanced\_ref & 0.3411 & 0.0013 & 0.3603 & 0.0123 & 0.5607 & 0.0120 \\
+leaf\_id\_5fold & genus\_5class & all\_features & 112 & logreg\_balanced\_ref & 0.9632 & 0.0126 & 0.9673 & 0.0115 & 0.9989 & 0.0011 \\
+leaf\_id\_5fold & species\_33class & all\_features & 112 & logreg\_balanced\_ref & 0.9460 & 0.0045 & 0.9415 & 0.0026 & 0.9935 & 0.0030 \\
+tree\_id\_2fold\_crosstree & genus\_5class & all\_features & 112 & logreg\_balanced\_ref & 0.9164 & 0.0139 & 0.9270 & 0.0097 & 0.9934 & 0.0031 \\
+tree\_id\_2fold\_crosstree & species\_32class\_multitree & all\_features & 112 & logreg\_balanced\_ref & 0.7955 & 0.0042 & 0.8019 & 0.0020 & 0.9408 & 0.0023 \\
+\bottomrule
+\end{tabular}
+\end{table}
